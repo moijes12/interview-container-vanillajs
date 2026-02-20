@@ -1,4 +1,4 @@
-# interview-container-vanillajs :Rocket:
+# interview-container-vanillajs :rocket:
 This repository contains files required to quickly setup an environment for Vanilla JS interviews requiring only HTML, CSS and JS coding. This will be useful for JS machine coding interviews. The environment is set up using Visual Studio Code's Remote Containers feature, which allows you to develop inside a containerized environment. This ensures that you have a consistent setup regardless of your local machine's configuration. The environment can be discarded after the interview, making it a clean and efficient solution for interview preparation.
 
 This repository contains:
